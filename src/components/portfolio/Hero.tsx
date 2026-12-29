@@ -41,6 +41,7 @@ export default function Hero() {
               src="/hero/hero.jpg"
               alt="Leonardo Moretti, fotógrafo y artista visual"
               fill
+              sizes="100vw"
               className="object-cover"
               priority
             />
