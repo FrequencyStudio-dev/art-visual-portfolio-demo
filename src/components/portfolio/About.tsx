@@ -32,17 +32,15 @@ export default function About() {
             </h2>
 
             <p className="mb-6 font-display text-2xl leading-relaxed text-on-surface">
-              Leonardo Moretti es fotógrafo y director de arte radicado en
-              Buenos Aires, con una práctica que atraviesa el ámbito
-              editorial y la cultura visual contemporánea.
+              Soy fotógrafo y director de arte, especializado en fotografía editorial, 
+              retratos y proyectos visuales para marcas y artistas.
             </p>
 
             <p className="mb-10 font-body text-base leading-relaxed text-on-surface-variant">
-              Su práctica combina fotografía, composición y dirección visual
-              para crear imágenes distintivas para marcas independientes,
-              publicaciones y proyectos culturales. Basada en la geometría
-              arquitectónica y la materialidad táctil, cada encargo se aborda
-              como un universo visual cohesivo.
+              Trabajo con la luz, la composición y los detalles para construir imágenes con 
+              identidad propia. Desarrollo proyectos fotográficos que combinan una mirada estética 
+              personal con las necesidades de cada cliente, desde producciones individuales hasta 
+              campañas y contenidos visuales.
             </p>
 
             {/* Specifications */}
